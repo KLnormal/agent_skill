@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术方案审查"
+  short_description: "用当前代码与实测证据审查因果判断、替代解释和新增失效模式"
+  default_prompt: "用 $technical-review 审查我的技术方案，直接指出错误和反证，区分已验证结论与推测并给出最小实验。"

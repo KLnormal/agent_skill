@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人代码书写规范"
+  short_description: "按个人习惯编写精简的 C/C++，明确状态、接口与边界归属"
+  default_prompt: "用 $author-control-style 阅读相邻代码和调用方，按我的习惯以最小完整职责实现需求。"
